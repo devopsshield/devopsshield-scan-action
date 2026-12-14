@@ -1,6 +1,6 @@
 ---
 title: Security Policy
-description: How to report a security vulnerability in the DevOps Shield Security Scan GitHub Action
+description: How to report a security vulnerability in the DevOps Shield Security Scanner GitHub Action
 ms.date: 2026-12-11
 ---
 
