@@ -1,4 +1,4 @@
-export const PERMISSIONS_URL = 'https://github.com/devopsabcs-engineering/devopsshield-scan-action/blob/main/docs/permissions.md';
+export const PERMISSIONS_URL = 'https://github.com/devopsshield/devopsshield-scan-action/blob/main/docs/permissions.md';
 
 const TEMPLATES: Record<string, string> = {
   // scanner-core keys

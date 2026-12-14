@@ -22990,7 +22990,7 @@ function requireGitHubDotCom(apiUrl) {
 }
 
 // src/messages.ts
-var PERMISSIONS_URL = "https://github.com/devopsabcs-engineering/devopsshield-scan-action/blob/main/docs/permissions.md";
+var PERMISSIONS_URL = "https://github.com/devopsshield/devopsshield-scan-action/blob/main/docs/permissions.md";
 var TEMPLATES = {
   // scanner-core keys
   PlatformUnsupported: "Runner platform '%s' is not supported. The DevOps Shield scanner image is pinned for Linux only; use a Linux runner such as ubuntu-24.04.",

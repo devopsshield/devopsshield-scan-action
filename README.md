@@ -99,7 +99,7 @@ jobs:
 
       - name: Scan the organization
         id: scan
-        uses: devopsabcs-engineering/devopsshield-scan-action@<full-sha> # v1.0.0
+        uses: devopsshield/devopsshield-scan-action@<full-sha> # v1.0.0
         with:
           organization: ${{ github.repository_owner }}
           token: ${{ steps.app-token.outputs.token }}
@@ -123,7 +123,7 @@ jobs:
       contents: read
     steps:
       - name: Scan the organization
-        uses: devopsabcs-engineering/devopsshield-scan-action@<full-sha> # v1.0.0
+        uses: devopsshield/devopsshield-scan-action@<full-sha> # v1.0.0
         with:
           organization: contoso
           token: ${{ secrets.DEVOPSSHIELD_SCAN_TOKEN }}

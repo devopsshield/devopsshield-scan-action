@@ -12,6 +12,9 @@ updates:
       # typescript-eslint 8 supports TypeScript < 6.1.
       - dependency-name: typescript
         update-types: [version-update:semver-major]
+      # Types track the node24 action runtime.
+      - dependency-name: '@types/node'
+        update-types: [version-update:semver-major]
     # dist/ must be rebuilt for runtime updates; check-dist fails until it is.
   - package-ecosystem: github-actions
     directory: /
