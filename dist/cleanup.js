@@ -21681,7 +21681,7 @@ var STATE_OWNER = "devopsshield-owner";
 var STATE_PRIVATE_DIR = "devopsshield-private-dir";
 
 // src/messages.ts
-var PERMISSIONS_URL = "https://github.com/devopsabcs-engineering/devopsshield-scan-action/blob/main/docs/permissions.md";
+var PERMISSIONS_URL = "https://github.com/devopsshield/devopsshield-scan-action/blob/main/docs/permissions.md";
 var TEMPLATES = {
   // scanner-core keys
   PlatformUnsupported: "Runner platform '%s' is not supported. The DevOps Shield scanner image is pinned for Linux only; use a Linux runner such as ubuntu-24.04.",
