@@ -1,4 +1,4 @@
-name: DevOps Shield Security Scan
+name: DevOps Shield Security Scanner
 description: Scan a GitHub organization with the digest-pinned DevOps Shield v6 scanner and write receipt-verified SARIF and CSV reports.
 author: DevOps Shield
 branding:
